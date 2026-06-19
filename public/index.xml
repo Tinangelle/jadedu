@@ -2,24 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>JadeDu</title>
-    <link>http://localhost:1313/jadedu/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on JadeDu</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 23 May 2026 15:56:12 -0400</lastBuildDate>
-    <atom:link href="http://localhost:1313/jadedu/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hello World</title>
-      <link>http://localhost:1313/jadedu/posts/hello-world/</link>
-      <pubDate>Sat, 23 May 2026 15:56:12 -0400</pubDate>
-      <guid>http://localhost:1313/jadedu/posts/hello-world/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>About</title>
-      <link>http://localhost:1313/jadedu/about/</link>
+      <title>关于</title>
+      <link>http://localhost:1313/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/jadedu/about/</guid>
+      <guid>http://localhost:1313/about/</guid>
       <description>&lt;p&gt;你好。我目前在读心理学，同时也是 Ignis Solaris Studio 的创始人兼独立开发者。&lt;/p&gt;
 &lt;p&gt;我的履历看起来跨度有点大：做过游戏测试，写过不少文字，最近又因为一门课彻底迷上了动物行为学。但其实它们对我来说是一码事: 我喜欢观察事物运转的真实逻辑，然后用自己的方式把它们重构出来。&lt;/p&gt;
 &lt;h2 id=&#34;对自然的观察与重构&#34;&gt;对自然的观察与重构&lt;/h2&gt;

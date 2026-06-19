@@ -14,10 +14,10 @@ title = 'JadeDu'
 
 [languages.zh.params]
 languageAltTitle = '中文'
-description = 'Jade Du — Ignis Solaris Studio 开发者'
+description = 'Jade Du — Ignis Solaris Studio 创始人'
 
 [languages.zh.params.profileMode]
-subtitle = 'Ignis Solaris Studio 开发者 | 心理学背景 & QA 老将'
+subtitle = 'Ignis Solaris Studio创始人 | 心理学背景 & 游戏开发'
 
 [[languages.zh.menu.main]]
 name = '关于'
@@ -52,10 +52,10 @@ title = 'JadeDu'
 
 [languages.en.params]
 languageAltTitle = 'EN'
-description = 'Jade Du — Dev @ Ignis Solaris Studio'
+description = 'Jade Du — Founder @ Ignis Solaris Studio'
 
 [languages.en.params.profileMode]
-subtitle = 'Dev @ Ignis Solaris Studio | Psychology-driven & QA veteran.'
+subtitle = 'Founder @ Ignis Solaris Studio | Psychology background & Game development'
 
 [[languages.en.menu.main]]
 name = 'About'
@@ -90,10 +90,10 @@ title = 'JadeDu'
 
 [languages.fr.params]
 languageAltTitle = 'FR'
-description = 'Jade Du — Développeuse @ Ignis Solaris Studio'
+description = 'Jade Du — Fondatrice @ Ignis Solaris Studio'
 
 [languages.fr.params.profileMode]
-subtitle = 'Dév. @ Ignis Solaris Studio | Psychologie & vétéran QA.'
+subtitle = 'Fondatrice @ Ignis Solaris Studio | Psychologie & développement de jeux'
 
 [[languages.fr.menu.main]]
 name = 'À propos'
